@@ -1,0 +1,53 @@
+name: Idea
+description: Request new work or an enhancement. It goes to go/no-go before it reaches the backlog.
+type: Idea
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include member names, member IDs, dates of birth, claim numbers or any other PHI. Link the ticket instead.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What isn't working, or what can't be done today?
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who has the problem
+      description: Which team, client, partner or member group, and roughly how many.
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: Value
+      description: What changes if this is done? Revenue, client retention, hours saved, risk avoided.
+    validations:
+      required: true
+  - type: input
+    id: goal
+    attributes:
+      label: Company goal or Rock it supports
+      description: Leave blank if you don't know; the intake analyst will fill it in.
+  - type: input
+    id: need-by
+    attributes:
+      label: Needed by
+      description: A date and the reason for it (client go-live, contract term, regulation), or "no hard date".
+    validations:
+      required: true
+  - type: input
+    id: requester
+    attributes:
+      label: Requested by
+      description: Your name and team.
+    validations:
+      required: true
+  - type: input
+    id: ticket
+    attributes:
+      label: Ticket number
+      description: If this came from a service desk ticket.
